@@ -1,0 +1,8 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="vertical" android:gravity="center" android:padding="24dp" android:background="#FFF9F0" android:layout_width="match_parent" android:layout_height="match_parent">
+<TextView android:text="Blinkit Clone" android:textSize="28sp" android:textStyle="bold" android:textColor="#0C831F" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+<EditText android:id="@+id/emailInput" android:hint="Email" android:inputType="textEmailAddress" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+<EditText android:id="@+id/passwordInput" android:hint="Password" android:inputType="textPassword" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+<Button android:id="@+id/loginButton" android:text="Login" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+<Button android:id="@+id/registerButton" android:text="Create account" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+<Button android:id="@+id/skipButton" android:text="Continue demo without login" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+</LinearLayout>

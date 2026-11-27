@@ -1,0 +1,7 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="vertical" android:padding="16dp" android:background="#FFF9F0" android:layout_width="match_parent" android:layout_height="match_parent">
+<TextView android:text="Your Cart" android:textSize="24sp" android:textStyle="bold" android:textColor="#222222" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+<androidx.recyclerview.widget.RecyclerView android:id="@+id/cartList" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"/>
+<TextView android:id="@+id/totalText" android:text="Total: Rs. 0" android:textSize="20sp" android:textStyle="bold" android:textColor="#222222" android:padding="12dp" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+<EditText android:id="@+id/addressInput" android:hint="Delivery address" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+<Button android:id="@+id/placeOrderButton" android:text="Place demo order" android:backgroundTint="#0C831F" android:textColor="#FFFFFF" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+</LinearLayout>

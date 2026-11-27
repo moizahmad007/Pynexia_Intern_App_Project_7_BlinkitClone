@@ -1,0 +1,7 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="vertical" android:background="@drawable/product_bg" android:padding="12dp" android:layout_margin="6dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+<TextView android:id="@+id/productEmoji" android:text="🥑" android:textSize="44sp" android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+<TextView android:id="@+id/productName" android:text="Product" android:textColor="#222222" android:textStyle="bold" android:textSize="16sp" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+<TextView android:id="@+id/productDesc" android:text="500 g" android:textColor="#666666" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+<TextView android:id="@+id/productPrice" android:text="Rs. 100" android:textStyle="bold" android:textColor="#222222" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+<Button android:id="@+id/addButton" android:text="ADD" android:backgroundTint="#0C831F" android:textColor="#FFFFFF" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+</LinearLayout>
